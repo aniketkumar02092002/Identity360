@@ -1,0 +1,10 @@
+timestamp,action,employee,status,details
+2026-12-03T18:17:13.250020+00:00,JOINER,karthik.kumar@lodsm727413.onmicrosoft.com,REJECTED,Invalid tenant domain
+2026-12-03T18:17:13.251145+00:00,JOINER,priya.sharma@lodsm727413.onmicrosoft.com,REJECTED,Invalid tenant domain
+2026-12-03T18:43:55.601478+00:00,MOVER,karthik.kumar@lodsm727413.onmicrosoft.com,REJECTED,Invalid tenant domain
+2026-12-03T18:43:55.602452+00:00,MOVER,priya.sharma@lodsm727413.onmicrosoft.com,REJECTED,Invalid tenant domain
+2026-12-03T18:48:45.769484+00:00,MOVER,karthik.kumar@lodsm727413.onmicrosoft.com,REJECTED,Invalid tenant domain
+2026-12-03T18:48:45.770745+00:00,MOVER,priya.sharma@lodsm727413.onmicrosoft.com,REJECTED,Invalid tenant domain
+2026-12-03T18:54:35.450975+00:00,MOVER,karthik.kumar@lodsm727413.onmicrosoft.com,SUCCESS,Department and job title updated
+2026-12-03T18:54:39.213810+00:00,MOVER,priya.sharma@lodsm727413.onmicrosoft.com,SUCCESS,Department and job title updated
+2026-12-03T19:07:28.712741+00:00,LEAVER,priya.sharma@lodsm727413.onmicrosoft.com,SUCCESS,Account disabled. Reason: Employee Exit
